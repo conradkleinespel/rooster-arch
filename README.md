@@ -1,6 +1,7 @@
 # Rooster for Arch Linux
 
-Arch Linux package for Rooster. You can install from source or via the AUR: https://aur.archlinux.org/packages/rooster.
+Arch Linux package for Rooster. You can install from source or via the AUR:
+https://aur.archlinux.org/packages/rooster.
 
 ## Instructions
 
@@ -15,6 +16,7 @@ makepkg -i
 ```
 
 Then, publish to the AUR:
+
 ```sh
 git clone ssh://aur@aur.archlinux.org/rooster.git aur-version
 cp README.md PKGBUILD .SRCINFO aur-version/
